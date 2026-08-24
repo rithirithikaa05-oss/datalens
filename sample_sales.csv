@@ -1,0 +1,7 @@
+Order ID,Department,Sales,Profit,Order Date,Region,Reviewed
+1001, North ,1200,240,2026-01-05,East,True
+1002,South,850,120,2026-01-06,West,False
+1003,North,,180,2026-01-07,East,True
+1003,North,,180,2026-01-07,East,True
+1004,South,2100,500,2026-01-08,North,True
+1005,Online,450,45,,South,
